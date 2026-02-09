@@ -14,16 +14,15 @@
 
 @implementation GGObject
 
-
-
 @end
 
 int main(int argc, const char * argv[]) {
     @autoreleasepool {
         // insert code here...
-        NSLog(@"Hello, World!");
-        GGObject *obj = [[GGObject alloc] init];
-        NSLog(@"%zd", class_getInstanceSize(obj.class));
+//        NSLog(@"Hello, World!");
+//        GGObject *obj = [[GGObject alloc] init];
+//        NSLog(@"%zd", class_getInstanceSize(obj.class));
+        NSObject *obj = [[NSObject alloc] init];
     }
     return 0;
 }
